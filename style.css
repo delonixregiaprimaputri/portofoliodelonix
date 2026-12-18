@@ -8,6 +8,11 @@ body {
   background-color: #00d9ff;
   color: white;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image:
+    linear-gradient(to bottom, rgb(251, 255, 130) 0%,
+    transparent 45%),
+    linear-gradient(to top, rgb(251, 255, 130) 0%,
+    transparent 50%);
 }
 
 .welcome {
@@ -271,10 +276,10 @@ section:target {
 }
 
 .form button {
-  padding: 12px;
+  padding: 10px;
   border: none;
   border-radius: 15px;
-  background-color: khaki;
-  color: #a50243;
+  background-color: rgb(228, 107, 160);
+  color: khaki;
   cursor: pointer;
 }
